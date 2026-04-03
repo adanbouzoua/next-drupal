@@ -1,0 +1,11 @@
+uuid: 6788c064-119b-43fd-87bb-15be25fa3e0d
+langcode: en
+status: true
+dependencies:
+  module:
+    - simple_oauth
+id: oauth2_token.token
+label: Token
+description: null
+targetEntityType: oauth2_token
+cache: true

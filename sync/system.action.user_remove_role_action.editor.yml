@@ -1,0 +1,14 @@
+uuid: 8f9ca44e-1d07-46e6-befa-4c20dffcf2c5
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.editor
+  module:
+    - user
+id: user_remove_role_action.editor
+label: 'Remove the Editor role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: editor

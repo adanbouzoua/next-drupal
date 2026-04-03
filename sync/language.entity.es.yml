@@ -1,0 +1,11 @@
+uuid: 9115815d-547a-4e8c-b66a-08d03f5ffcfb
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: zMB9ry6srBzolYME_HGgBkzGve1qBlnsQ8C3wT6CQxs
+id: es
+label: Spanish
+direction: ltr
+weight: 1
+locked: false

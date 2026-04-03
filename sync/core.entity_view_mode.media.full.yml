@@ -1,0 +1,13 @@
+uuid: 27aeb3cf-e4e7-48c2-aaf4-ce93b3bfda86
+langcode: en
+status: false
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: dTfAUHooYV0uOVPO3saGpgv-c5PppJXDwxvwRTJOycM
+id: media.full
+label: 'Full content'
+description: ''
+targetEntityType: media
+cache: true

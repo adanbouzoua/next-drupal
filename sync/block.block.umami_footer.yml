@@ -1,0 +1,27 @@
+uuid: c2946187-025d-4874-8890-bf6770b575c4
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.footer
+  module:
+    - system
+  theme:
+    - umami
+_core:
+  default_config_hash: stVz-qV9qOIT1JtWHXYPfuYiKQY2MGh_meBdU43hC6g
+id: umami_footer
+theme: umami
+region: footer
+weight: 0
+provider: null
+plugin: 'system_menu_block:footer'
+settings:
+  id: 'system_menu_block:footer'
+  label: 'Tell us what you think'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: false
+visibility: {  }

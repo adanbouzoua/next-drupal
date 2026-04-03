@@ -1,0 +1,11 @@
+uuid: 8fa70fab-545b-46f3-b17f-4384d2b29d1b
+langcode: en
+status: true
+dependencies: {  }
+id: next_app
+label: 'Next.js App'
+base_url: 'http://localhost:3000'
+preview_url: 'http://localhost:3000/api/preview'
+preview_secret: preview-secret-2024
+revalidate_url: 'http://localhost:3000/api/revalidate'
+revalidate_secret: revalidate-secret-2024

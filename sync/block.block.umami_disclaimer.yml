@@ -1,0 +1,28 @@
+uuid: 8d9e4758-a6d6-4950-af0f-536e37c14b0b
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:disclaimer_block:9b4dcd67-99f3-48d0-93c9-2c46648b29de'
+  module:
+    - block_content
+  theme:
+    - umami
+  enforced:
+    module:
+      - demo_umami_content
+_core:
+  default_config_hash: YgutYoK8tC96UKrrKG9ecmqOzEpsc8IMZm1T0GlF2K4
+id: umami_disclaimer
+theme: umami
+region: bottom
+weight: 10
+provider: null
+plugin: 'block_content:9b4dcd67-99f3-48d0-93c9-2c46648b29de'
+settings:
+  id: 'block_content:9b4dcd67-99f3-48d0-93c9-2c46648b29de'
+  label: 'Umami disclaimer'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

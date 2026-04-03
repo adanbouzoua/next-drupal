@@ -1,0 +1,11 @@
+uuid: dbdc64ce-ae84-4543-9d98-e80fef87d118
+langcode: en
+status: true
+dependencies:
+  module:
+    - content_moderation
+id: content_moderation_state.token
+label: Token
+description: null
+targetEntityType: content_moderation_state
+cache: true
